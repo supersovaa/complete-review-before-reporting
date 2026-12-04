@@ -7,6 +7,12 @@ description: Use for initial and follow-up reviews of code, documents, or other 
 
 Before reporting a cycle’s findings, finish the available review scope and consult the canonical sources needed to judge correctness. On a later cycle, apply the convergence rules to the fixes and affected scope.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | すべてのレビュー |
+
 ## Purpose
 
 Finish the available review scope before reporting the cycle’s findings. Use subsequent cycles to verify fixes and bring the review to a close.
